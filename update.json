@@ -1,0 +1,6 @@
+{
+ "code": 7,
+ "name": "3.3",
+ "notes": "Easier AI key setup: a Paste button, automatic retries, and clearer reasons when Google rejects a key.",
+ "sha256": "57e854027085e68dbd939b674585b909fb591a01fedfcb16e816b8bd1fb8503c"
+}
