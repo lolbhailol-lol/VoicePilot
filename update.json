@@ -1,6 +1,6 @@
 {
- "code": 7,
- "name": "3.3",
- "notes": "Easier AI key setup: a Paste button, automatic retries, and clearer reasons when Google rejects a key.",
- "sha256": "57e854027085e68dbd939b674585b909fb591a01fedfcb16e816b8bd1fb8503c"
+ "code": 8,
+ "name": "3.4",
+ "notes": "Much faster: acts while you are still speaking. Stops asking about things you told it to do. Your code word can now be as short as lol.",
+ "sha256": "7bbd69b4d1ebd4ee66f46e76b8e70c313902a291d8058d3477bd47d3dadd3422"
 }
